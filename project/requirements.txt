@@ -1,0 +1,10 @@
+# Runtime packages
+pandas
+joblib
+scikit-learn
+ollama
+
+# Notebook and analysis packages
+jupyter
+matplotlib
+seaborn

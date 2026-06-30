@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.venv/
+venv/
+env/
+.env
+.env.*
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+*.log
+
+# Generated local reports can be kept out of future commits if desired.
+# project/reports/*.txt

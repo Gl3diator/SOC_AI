@@ -1,0 +1,34 @@
+**Incident Title:** Anomalous Network Activity Detected on August 20, 2018
+
+**Executive Summary:**
+On August 20, 2018 at 15:40:00+0100, an alert was triggered by the security monitoring system due to anomalous network activity. The alert indicates a high risk level and is associated with suspicious behavior.
+
+**Technical Analysis:**
+
+* **HTTP Indicators:**
+	+ HTTP total requests: 56
+	+ HTTP unique URL rate: 0.8929 (Not provided)
+	+ HTTP 404 rate: 0.9821 (Not provided)
+	+ HTTP POST rate: 0.9643 (Not provided)
+	+ HTTP total bytes: 40091
+	+ HTTP average bytes: 715.91
+* **DNS Indicators:**
+	+ DNS total queries: 0
+	+ DNS unique servers: 0
+
+**Why the ML Model Triggered the Alert:**
+The machine learning model predicted an anomaly with a score of -0.2628890446394486, indicating unusual behavior.
+
+**Possible Attack Hypothesis:**
+Based on the alert data, it is possible that the source IP (61.75.35.114) was involved in a potential reconnaissance or exploitation attempt. The unusually high HTTP total requests and rates may indicate an attempt to scan or probe the network for vulnerabilities.
+
+**Risk Level:** High
+
+**Recommended SOC Actions:**
+
+1. Investigate the source IP (61.75.35.114) to determine its origin and purpose.
+2. Review system logs for any potential security incidents related to this activity.
+3. Monitor the affected systems for further suspicious behavior.
+
+**Final Analyst Note:**
+This incident highlights the importance of monitoring network activity in real-time to detect potential security threats. Further investigation is required to determine the scope and impact of this activity.

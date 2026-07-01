@@ -6,6 +6,9 @@
 
 <div align="center">
   <h1>SOC AI Assistant</h1>
+<p align="center">
+<img src="res/img/logo.png" height="400" alt="Project Logo" />  
+</p>
   <h6>Live Suricata network anomaly detection with local LLM-based SOC reporting</h6>
   <br />
 </div>
@@ -58,7 +61,7 @@ Suricata IDS / NSM
 /var/log/suricata/eve.json
         |
         v
-project/src/live_wazuh_soc_ai.py
+project/src/live_suricata_soc_ai.py
         |
         v
 HTTP/DNS feature aggregation per source IP
@@ -134,7 +137,7 @@ This processes existing SOC feature rows and generates reports only for anomalou
 Install and start Suricata first, then run:
 
 ```bash
-sudo ./venv/bin/python src/live_wazuh_soc_ai.py
+sudo ./venv/bin/python src/live_suricata_soc_ai.py
 ```
 
 By default, the live script watches:
@@ -167,15 +170,7 @@ soc_ai_git/
 ├── README.md
 ├── SECURITY.md
 ├── project/
-│   ├── dataset/
-│   ├── meta/
-│   ├── model/
-│   ├── notebooks/
 │   ├── reports/
-│   ├── requirements.txt
-│   ├── script/
-│   ├── setup
-│   └── src/
 └── res/
     └── img/
 ```

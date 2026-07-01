@@ -9,7 +9,6 @@ and this project follows [Semantic Versioning](https://semver.org/) where practi
 
 ### Added
 
-- GitHub-ready repository structure based on the reference `user-risk-detection` layout.
 - Root documentation and governance Markdown files.
 - Repo-relative paths for moved Python runtime scripts.
 

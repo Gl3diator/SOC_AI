@@ -8,7 +8,7 @@ Thank you for your interest in contributing to SOC AI Assistant.
 2. Clone your fork:
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/soc_ai_git.git
+   git clone https://github.com/Gl3diator/soc_ai_git.git
    cd soc_ai_git/project
    ```
 

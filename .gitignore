@@ -13,5 +13,3 @@ env/
 .DS_Store
 *.log
 
-# Generated local reports can be kept out of future commits if desired.
-# project/reports/*.txt

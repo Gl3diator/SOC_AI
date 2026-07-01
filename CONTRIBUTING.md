@@ -43,7 +43,7 @@ Thank you for your interest in contributing to SOC AI Assistant.
 - Verify Python files compile before submitting:
 
   ```bash
-  python -m py_compile project/src/live_wazuh_soc_ai.py project/src/soc_trigger.py
+  python -m py_compile project/src/live_suricata_soc_ai.py project/src/soc_trigger.py
   ```
 
 ## Reporting Issues

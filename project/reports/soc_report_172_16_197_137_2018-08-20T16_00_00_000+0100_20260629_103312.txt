@@ -1,0 +1,40 @@
+**Incident Title:** Anomalous Network Activity - High Risk Alert
+
+**Executive Summary:**
+A high-risk alert was triggered by our machine learning (ML) model on August 20, 2018, at 16:00:00. The alert indicates anomalous network activity originating from IP address 172.16.197.137. Further analysis reveals unusual HTTP traffic patterns and DNS queries.
+
+**Technical Analysis:**
+The ML prediction classified the anomaly as "Anomaly" with a score of -0.2432157083666222, indicating a high likelihood of malicious activity. The suspicious score is 6, which further supports this assessment.
+
+HTTP indicators show:
+
+* High total requests (115)
+* Elevated unique URL rate (0.8435)
+* Unusually high HTTP 404 rate (0.1304)
+* Low HTTP POST rate (0.0087)
+* Total bytes transferred (725855) with an average of 6311.78
+
+DNS indicators show:
+
+* High total queries (345)
+* Unique servers queried (4)
+
+Abnormal features detected include unusually high HTTP total requests and HTTP 404 rates.
+
+**Why the ML model triggered the alert:**
+The ML model's prediction is based on a combination of factors, including network traffic patterns, user behavior, and system logs. The model has been trained to identify anomalies that may indicate potential security threats.
+
+**Possible Attack Hypothesis:**
+Based on the observed indicators, it is possible that the IP address 172.16.197.137 is involved in malicious activity, such as a web scraping or reconnaissance attack. Further investigation is required to determine the nature and scope of the threat.
+
+**Risk Level:** High
+
+**Recommended SOC Actions:**
+
+1. Investigate the source IP address (172.16.197.137) for any signs of malware or unauthorized access.
+2. Review system logs for any related activity.
+3. Monitor network traffic for similar anomalies.
+4. Consider implementing additional security measures to prevent future attacks.
+
+**Final Analyst Note:**
+This incident highlights the importance of monitoring network traffic and DNS queries in real-time. The ML model's ability to detect anomalies has helped identify a potential threat, but further investigation is required to confirm the nature of the attack.
